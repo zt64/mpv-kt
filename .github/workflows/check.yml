@@ -55,7 +55,7 @@ jobs:
         run: ${{ runner.deps-cmd }}
 
       - name: Cache konan directory
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.konan
           key: ${{ runner.os }}-konan-${{ hashFiles('**/build.gradle.kts') }}
